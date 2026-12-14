@@ -7,7 +7,7 @@
 <!-- ───────────── HEADER ───────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f172a,50:6366f1,100:06b6d4&text=Nijam%20Ahmed&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20.NET%20%E2%80%A2%20Reporting%20%E2%80%A2%20Full-Stack&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f172a,50:6366f1,100:06b6d4&text=Nijam%20Ahmed&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20.NET%20%E2%80%A2%20Reporting&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=700&lines=Building+multi-tenant+ASP.NET+Core+apps;Turning+raw+data+into+powerful+reports;C%23+%7C+SQL+Server+%7C+FastReport+%7C+React;Based+in+Chattogram%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
@@ -69,7 +69,7 @@ I build business software that companies run on every day. My main project, **HO
 <tr>
 <td width="50%" valign="top">
 
-### 🎨 Frontend & Full-Stack
+### 🎨 Frontend & Web
 - **React** and modern JavaScript
 - **Blazor Server** apps (POS, management systems)
 - Responsive HTML / CSS interfaces
@@ -208,7 +208,7 @@ Structured tutorials and study material across programming, databases and web de
 
 <br/>
 
-*Open to collaboration on .NET, reporting and full-stack projects.*
+*Open to collaboration on .NET, reporting and web projects.*
 
 </div>
 
