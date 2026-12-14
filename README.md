@@ -79,6 +79,7 @@ I build business software that companies run on every day. My main project, **HO
 <td width="50%" valign="top">
 
 ### 🌱 Always Learning
+- **AI coding** and **agent coding**
 - **Python**: fundamentals, OOP, algorithms
 - Data structures and algorithms
 - Software design and clean code
@@ -182,6 +183,7 @@ Structured tutorials and study material across programming, databases and web de
 ## 🎯 Currently
 
 - 🔨 Expanding **HORP** with new reports and module features
+- 🤖 Learning **AI-assisted coding** and **agentic coding** (building with AI agents)
 - 📖 Studying **Python**, algorithms and software design
 - 🧩 Building modern **Blazor Server** applications
 - ✍️ Writing tutorials and structured learning material
