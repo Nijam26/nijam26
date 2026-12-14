@@ -29,7 +29,7 @@
 ```csharp
 public class NijamAhmed : IDeveloper
 {
-    public string Role        => "Software Developer";
+    public string Role        => "Senior Software Developer";
     public string Location    => "Halishahar, Chattogram, Bangladesh 🇧🇩";
     public string Focus       => "Multi-tenant ASP.NET Core business applications";
     public string Specialty   => "FastReport, SQL Server & Excel reporting";
@@ -71,6 +71,7 @@ I build business software that companies run on every day. My main project, **HO
 
 ### 🎨 Frontend & Full-Stack
 - **React** and modern JavaScript
+- **Blazor Server** apps (POS, management systems)
 - Responsive HTML / CSS interfaces
 - Component-driven UI design
 
@@ -209,7 +210,7 @@ Structured tutorials and study material across programming, databases and web de
 
 - 🔨 Expanding **HORP** with new reports and module features
 - 📖 Studying **Python**, algorithms and software design
-- 🧩 Building modern **Stand Alone Apps** applications
+- 🧩 Building modern **Blazor Server** applications
 - ✍️ Writing tutorials and structured learning material
 
 <br/>
@@ -228,10 +229,9 @@ Structured tutorials and study material across programming, databases and web de
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/YOUR_FACEBOOK)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@YOUR_CHANNEL)
+[![Email](https://img.shields.io/badge/Email-0f172a?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nijam93.ctg@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nijam-ahmed-389459252/)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/nijam26)
 
 <br/>
 
