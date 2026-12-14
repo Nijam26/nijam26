@@ -124,6 +124,7 @@ I build business software that companies run on every day. My main project, **HO
 ![AI](https://img.shields.io/badge/AI-6366f1?style=for-the-badge)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-06b6d4?style=for-the-badge)
 ![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-8b5cf6?style=for-the-badge)
+![Agent Harness](https://img.shields.io/badge/Agent%20Harness-f59e0b?style=for-the-badge)
 
 ### Tools
 <img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" alt="Tools" />
