@@ -177,18 +177,6 @@ Plays YouTube videos, whole YouTube playlists, direct video-file links from any 
 </td>
 <td width="50%" valign="top">
 
-### 🏭 HORP
-**Multi-tenant business platform**
-
-An ASP.NET Core application with Merchandising, Accounts and Inventory modules, built around powerful reporting.
-
-`ASP.NET Core` `SQL Server` `FastReport` `ClosedXML`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 ### 🍽️ RestaurantOS
 **Restaurant management system**
 
@@ -197,6 +185,8 @@ A Blazor Server app with POS, payments, accounts and an admin panel, plus a them
 `Blazor Server` `C#` `SQL Server`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ⚽ TurfControlSystem
@@ -207,8 +197,6 @@ A Blazor Server app for managing turf and sports facilities: bookings, operation
 `Blazor Server` `C#` `SQL Server`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 📚 Tutorials & Learning Content
@@ -217,9 +205,6 @@ A Blazor Server app for managing turf and sports facilities: bookings, operation
 Structured tutorials and study material across programming, databases and web development.
 
 `Python` `SQL` `HTML/CSS` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
 
 </td>
 </tr>
