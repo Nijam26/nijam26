@@ -98,26 +98,35 @@ I build business software that companies run on every day. My main project, **HO
 ### Languages
 <img src="https://skillicons.dev/icons?i=cs,js,py,html,css&theme=dark" alt="Languages" />
 
-### Frameworks & Libraries
-<img src="https://skillicons.dev/icons?i=dotnet,react,bootstrap&theme=dark" alt="Frameworks" />
-
-### Database & Tools
-<img src="https://skillicons.dev/icons?i=mssql,git,github,vscode,visualstudio&theme=dark" alt="Tools" />
-
-<br/><br/>
-
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=databricks&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+### Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=dotnet,react,bootstrap&theme=dark" alt="Frameworks" />
+
+![.NET](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=for-the-badge&logo=blazor&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+
+### Database & Reporting
+<img src="https://skillicons.dev/icons?i=mssql&theme=dark" alt="Database" />
+
+![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![FastReport](https://img.shields.io/badge/FastReport-0f172a?style=for-the-badge&logo=readthedocs&logoColor=white)
 ![Excel](https://img.shields.io/badge/ClosedXML%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+
+### AI & Modern Workflow
+![AI](https://img.shields.io/badge/AI-6366f1?style=for-the-badge)
+![AI Agents](https://img.shields.io/badge/AI%20Agents-06b6d4?style=for-the-badge)
+![Vibe Coding](https://img.shields.io/badge/Vibe%20Coding-8b5cf6?style=for-the-badge)
+
+### Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" alt="Tools" />
 
 </div>
 
