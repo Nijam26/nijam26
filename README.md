@@ -71,7 +71,6 @@ I build business software that companies run on every day. My main project, **HO
 
 ### 🎨 Frontend & Full-Stack
 - **React** and modern JavaScript
-- **Blazor Server** apps (POS, management systems)
 - Responsive HTML / CSS interfaces
 - Component-driven UI design
 
@@ -210,7 +209,7 @@ Structured tutorials and study material across programming, databases and web de
 
 - 🔨 Expanding **HORP** with new reports and module features
 - 📖 Studying **Python**, algorithms and software design
-- 🧩 Building modern **Blazor Server** applications
+- 🧩 Building modern **Stand Alone Apps** applications
 - ✍️ Writing tutorials and structured learning material
 
 <br/>
