@@ -7,7 +7,7 @@
 <!-- ───────────── HEADER ───────────── -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f172a,50:6366f1,100:06b6d4&text=Nijam%20Ahmed&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Senior%20Software%20Developer%20%E2%80%A2%20.NET%20%E2%80%A2%20Reporting%20%E2%80%A2%20Full-Stack&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0f172a,50:6366f1,100:06b6d4&text=Nijam%20Ahmed&fontColor=ffffff&fontSize=62&fontAlignY=38&desc=Software%20Developer%20%E2%80%A2%20.NET%20%E2%80%A2%20Reporting%20%E2%80%A2%20Full-Stack&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Header" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=6366F1&center=true&vCenter=true&width=700&lines=Building+multi-tenant+ASP.NET+Core+apps;Turning+raw+data+into+powerful+reports;C%23+%7C+SQL+Server+%7C+FastReport+%7C+React;Based+in+Chattogram%2C+Bangladesh+%F0%9F%87%A7%F0%9F%87%A9" alt="Typing SVG" />
@@ -29,7 +29,7 @@
 ```csharp
 public class NijamAhmed : IDeveloper
 {
-    public string Role        => "Senior Software Developer";
+    public string Role        => "Software Developer";
     public string Location    => "Halishahar, Chattogram, Bangladesh 🇧🇩";
     public string Focus       => "Multi-tenant ASP.NET Core business applications";
     public string Specialty   => "FastReport, SQL Server & Excel reporting";
@@ -175,33 +175,6 @@ Structured tutorials and study material across programming, databases and web de
 
 > 💡 Swap in repo links with pinned cards, for example:
 > `[![RestaurantOS](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=RestaurantOS&theme=tokyonight&hide_border=true)](https://github.com/YOUR_USERNAME/RestaurantOS)`
-
-<br/>
-
-<!-- ───────────── GITHUB STATS ───────────── -->
-## 📈 GitHub Stats
-
-<div align="center">
-
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=6366f1&icon_color=06b6d4&text_color=cbd5e1&count_private=true" alt="GitHub Stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=6366f1&text_color=cbd5e1" alt="Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=0f172a&ring=6366f1&fire=06b6d4&currStreakLabel=6366f1" alt="GitHub Streak" />
-
-</div>
-
-<br/>
-
-<!-- ───────────── CONTRIBUTION GRAPH ───────────── -->
-## 📊 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0f172a&color=cbd5e1&line=6366f1&point=06b6d4&area=true&area_color=6366f1&hide_border=true" alt="Activity Graph" width="100%" />
-
-</div>
 
 <br/>
 
