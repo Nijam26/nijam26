@@ -1,7 +1,6 @@
 <!-- ═══════════════════════════════════════════════════════════
      GitHub Profile README — Nijam Ahmed
-     Replace every YOUR_USERNAME with your GitHub username.
-     Save this as README.md in a repo named exactly like your username.
+     Save this as README.md in a repo named exactly like your GitHub username (nijam26).
      ═══════════════════════════════════════════════════════════ -->
 
 <!-- ───────────── HEADER ───────────── -->
@@ -15,8 +14,8 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=6366f1&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=06b6d4&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=nijam26&label=Profile%20Views&color=6366f1&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/nijam26?label=Followers&style=for-the-badge&color=06b6d4&logo=github)
 ![Location](https://img.shields.io/badge/Chattogram-Bangladesh-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white)
 
 </div>
@@ -129,6 +128,23 @@ I build business software that companies run on every day. My main project, **HO
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### 🆕 Latest Project: Hisab Khata (হিসাব খাতা)
+**A calm, local-first income & expense tracker for everyday personal finance**
+
+A small personal ledger built with plain HTML, CSS and JavaScript. It keeps income, expenses, categories and the balance in one quiet interface, in **English or বাংলা**, with a dashboard, side-by-side ledgers, customizable cards, a live theme editor and JSON backup/restore. Amounts are in Bangladeshi Taka (৳).
+
+🔒 **Private by default:** no account, backend, build step or analytics. Your ledger stays in your browser's `localStorage`.
+
+`HTML` `CSS` `JavaScript` `localStorage`
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nijam26.github.io/Hisab-Khata/)
+[![Source](https://img.shields.io/badge/Source-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nijam26/Hisab-Khata)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🏭 HORP
@@ -175,7 +191,7 @@ Structured tutorials and study material across programming, databases and web de
 </table>
 
 > 💡 Swap in repo links with pinned cards, for example:
-> `[![RestaurantOS](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=RestaurantOS&theme=tokyonight&hide_border=true)](https://github.com/YOUR_USERNAME/RestaurantOS)`
+> `[![RestaurantOS](https://github-readme-stats.vercel.app/api/pin/?username=nijam26&repo=RestaurantOS&theme=tokyonight&hide_border=true)](https://github.com/nijam26/RestaurantOS)`
 
 <br/>
 
