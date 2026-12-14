@@ -128,14 +128,14 @@ I build business software that companies run on every day. My main project, **HO
 
 <table>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
-### 🆕 Latest Project: Hisab Khata (হিসাব খাতা)
-**A calm, local-first income & expense tracker for everyday personal finance**
+### 🆕 Hisab Khata (হিসাব খাতা)
+**A calm, local-first income & expense tracker**
 
-A small personal ledger built with plain HTML, CSS and JavaScript. It keeps income, expenses, categories and the balance in one quiet interface, in **English or বাংলা**, with a dashboard, side-by-side ledgers, customizable cards, a live theme editor and JSON backup/restore. Amounts are in Bangladeshi Taka (৳).
+A personal ledger in plain HTML, CSS and JavaScript: income, expenses, categories and balance in one quiet interface. Works in **English or বাংলা**, with a dashboard, side-by-side ledgers, customizable cards, a live theme editor and JSON backup/restore. Amounts in ৳.
 
-🔒 **Private by default:** no account, backend, build step or analytics. Your ledger stays in your browser's `localStorage`.
+🔒 Private by default: no account, backend or analytics. Data stays in your browser.
 
 `HTML` `CSS` `JavaScript` `localStorage`
 
@@ -143,8 +143,38 @@ A small personal ledger built with plain HTML, CSS and JavaScript. It keeps inco
 [![Source](https://img.shields.io/badge/Source-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nijam26/Hisab-Khata)
 
 </td>
+<td width="50%" valign="top">
+
+### 🪪 Personal Info Editor
+**A local-first personal record you can copy from and export**
+
+Enter your details once, copy any field with one click, and export a bio-data sheet, a CV or a plain information sheet for other forms. Photos and signatures can be cropped, resized and cleaned up right in the page.
+
+🔒 No server, no account, no network request. Backups and documents are saved to your own computer.
+
+`HTML` `CSS` `JavaScript`
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nijam26.github.io/Personal-Info-Editor/)
+[![Source](https://img.shields.io/badge/Source-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nijam26/Personal-Info-Editor)
+
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🎬 VibePlay
+**Collect videos into playlists and watch them in one place**
+
+Plays YouTube videos, whole YouTube playlists, direct video-file links from any website and video files from your own computer, all in the same player. Build playlists with custom covers, pin, rename and drag to reorder them, with Recently added and Favorites shortcuts on the dashboard.
+
+🔒 No sign-up, no account, no server. Playlists, settings and watch history stay in your browser.
+
+`Web App` `YouTube` `Playlists`
+
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit-6366f1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://nijam26.github.io/VibePlay/)
+[![Source](https://img.shields.io/badge/Source-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nijam26/VibePlay)
+
+</td>
 <td width="50%" valign="top">
 
 ### 🏭 HORP
@@ -155,6 +185,8 @@ An ASP.NET Core application with Merchandising, Accounts and Inventory modules, 
 `ASP.NET Core` `SQL Server` `FastReport` `ClosedXML`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🍽️ RestaurantOS
@@ -165,8 +197,6 @@ A Blazor Server app with POS, payments, accounts and an admin panel, plus a them
 `Blazor Server` `C#` `SQL Server`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### ⚽ TurfControlSystem
@@ -177,6 +207,8 @@ A Blazor Server app for managing turf and sports facilities: bookings, operation
 `Blazor Server` `C#` `SQL Server`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 📚 Tutorials & Learning Content
@@ -185,6 +217,9 @@ A Blazor Server app for managing turf and sports facilities: bookings, operation
 Structured tutorials and study material across programming, databases and web development.
 
 `Python` `SQL` `HTML/CSS` `JavaScript`
+
+</td>
+<td width="50%" valign="top">
 
 </td>
 </tr>
