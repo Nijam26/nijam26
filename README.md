@@ -114,10 +114,14 @@ I build business software that companies run on every day. My main project, **HO
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
 ### Database & Reporting
-<img src="https://skillicons.dev/icons?i=mssql&theme=dark" alt="Database" />
+<p>
+  <a href="https://github.com/FastReports">
+    <img src="https://avatars.githubusercontent.com/u/1180605?s=96&v=4" width="48" height="48" alt="FastReport" />
+  </a>
+</p>
 
 ![MSSQL](https://img.shields.io/badge/MSSQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![FastReport](https://img.shields.io/badge/FastReport-0f172a?style=for-the-badge&logo=readthedocs&logoColor=white)
+![FastReport](https://img.shields.io/badge/FastReport-0f172a?style=for-the-badge)
 ![Excel](https://img.shields.io/badge/ClosedXML%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
 ### AI & Modern Workflow
