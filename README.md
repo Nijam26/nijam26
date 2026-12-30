@@ -210,6 +210,8 @@ A Blazor Server app for managing turf and sports facilities: bookings, operation
 
 `Blazor Server` `C#` `SQL Server`
 
+[![Source](https://img.shields.io/badge/Source-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nijam26/TurfControlSystem)
+
 </td>
 <td width="50%" valign="top">
 
@@ -219,6 +221,8 @@ A Blazor Server app for managing turf and sports facilities: bookings, operation
 Structured tutorials and study material across programming, databases and web development.
 
 `Python` `SQL` `HTML/CSS` `JavaScript`
+
+[![Source](https://img.shields.io/badge/Source-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nijam26/RestaurantOS)
 
 </td>
 </tr>
